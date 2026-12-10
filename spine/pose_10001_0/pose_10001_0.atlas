@@ -1,0 +1,182 @@
+
+pose_10001_0.png
+pma: true
+size: 2048,2048
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+Body
+  rotate: false
+  xy: 4, 56
+  size: 1925, 1986
+  orig: 1925, 1986
+  offset: 0, 0
+  index: -1
+Center
+  rotate: false
+  xy: 1933, 343
+  size: 5, 5
+  orig: 5, 5
+  offset: 0, 0
+  index: -1
+Cheek1
+  rotate: true
+  xy: 1933, 1290
+  size: 171, 67
+  orig: 173, 69
+  offset: 1, 1
+  index: -1
+Cheek2
+  rotate: true
+  xy: 1933, 1853
+  size: 189, 75
+  orig: 191, 77
+  offset: 1, 1
+  index: -1
+Eye1
+  rotate: true
+  xy: 1933, 1659
+  size: 190, 69
+  orig: 190, 70
+  offset: 0, 1
+  index: -1
+Eye2
+  rotate: true
+  xy: 1933, 1465
+  size: 190, 63
+  orig: 190, 65
+  offset: 0, 1
+  index: -1
+Eye3
+  rotate: true
+  xy: 2000, 1478
+  size: 177, 42
+  orig: 179, 42
+  offset: 1, 0
+  index: -1
+Eye4
+  rotate: true
+  xy: 1933, 942
+  size: 172, 44
+  orig: 172, 44
+  offset: 0, 0
+  index: -1
+Eyebrow1
+  rotate: true
+  xy: 1933, 616
+  size: 153, 43
+  orig: 154, 43
+  offset: 1, 0
+  index: -1
+Eyebrow2
+  rotate: true
+  xy: 1933, 1118
+  size: 168, 49
+  orig: 171, 51
+  offset: 1, 1
+  index: -1
+Eyebrow3
+  rotate: true
+  xy: 1933, 773
+  size: 165, 41
+  orig: 167, 42
+  offset: 1, 1
+  index: -1
+Eyebrow4
+  rotate: true
+  xy: 2006, 1688
+  size: 161, 35
+  orig: 162, 36
+  offset: 1, 1
+  index: -1
+Mouth1_1
+  rotate: false
+  xy: 1933, 387
+  size: 27, 12
+  orig: 27, 13
+  offset: 0, 0
+  index: -1
+Mouth1_2
+  rotate: false
+  xy: 1933, 482
+  size: 32, 39
+  orig: 32, 39
+  offset: 0, 0
+  index: -1
+Mouth2_1
+  rotate: false
+  xy: 1933, 369
+  size: 21, 14
+  orig: 22, 15
+  offset: 1, 0
+  index: -1
+Mouth2_2
+  rotate: false
+  xy: 1933, 525
+  size: 35, 46
+  orig: 35, 47
+  offset: 0, 1
+  index: -1
+Mouth3_1
+  rotate: false
+  xy: 1933, 403
+  size: 30, 11
+  orig: 31, 12
+  offset: 0, 1
+  index: -1
+Mouth3_2
+  rotate: false
+  xy: 1933, 444
+  size: 27, 34
+  orig: 27, 35
+  offset: 0, 1
+  index: -1
+Mouth4_1
+  rotate: false
+  xy: 1933, 418
+  size: 34, 22
+  orig: 35, 24
+  offset: 0, 1
+  index: -1
+Mouth4_2
+  rotate: false
+  xy: 1933, 575
+  size: 49, 37
+  orig: 49, 39
+  offset: 0, 1
+  index: -1
+Nose
+  rotate: false
+  xy: 1933, 352
+  size: 8, 13
+  orig: 8, 14
+  offset: 0, 0
+  index: -1
+
+pose_10001_02.png
+pma: true
+size: 2048,2048
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+Effect
+  rotate: false
+  xy: 4, 314
+  size: 1519, 1209
+  orig: 1520, 1211
+  offset: 0, 1
+  index: -1
+
+pose_10001_03.png
+pma: true
+size: 2048,2048
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+BG
+  rotate: false
+  xy: 4, 55
+  size: 1342, 1291
+  orig: 1342, 1291
+  offset: 0, 0
+  index: -1

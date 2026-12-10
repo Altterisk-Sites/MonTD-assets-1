@@ -1,0 +1,287 @@
+
+pose_10080_0.png
+pma: true
+size: 2048,2048
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+Blue5
+  rotate: false
+  xy: 548, 1781
+  size: 182, 139
+  orig: 182, 139
+  offset: 0, 0
+  index: -1
+Cheek8
+  rotate: false
+  xy: 1737, 1890
+  size: 192, 82
+  orig: 192, 82
+  offset: 0, 0
+  index: -1
+Cheek9
+  rotate: false
+  xy: 2, 1849
+  size: 192, 82
+  orig: 192, 82
+  offset: 0, 0
+  index: -1
+Effect
+  rotate: false
+  xy: 732, 792
+  size: 1274, 1096
+  orig: 1274, 1096
+  offset: 0, 0
+  index: -1
+Eye1
+  rotate: false
+  xy: 1387, 1910
+  size: 173, 65
+  orig: 173, 65
+  offset: 0, 0
+  index: -1
+Eye10
+  rotate: false
+  xy: 690, 1922
+  size: 173, 59
+  orig: 173, 59
+  offset: 0, 0
+  index: -1
+Eye11
+  rotate: false
+  xy: 865, 1921
+  size: 170, 59
+  orig: 170, 59
+  offset: 0, 0
+  index: -1
+Eye12
+  rotate: false
+  xy: 2, 1934
+  size: 167, 50
+  orig: 167, 50
+  offset: 0, 0
+  index: -1
+Eye2
+  rotate: false
+  xy: 1562, 1902
+  size: 173, 73
+  orig: 173, 73
+  offset: 0, 0
+  index: -1
+Eye3
+  rotate: false
+  xy: 1212, 1915
+  size: 173, 63
+  orig: 173, 63
+  offset: 0, 0
+  index: -1
+Eye4
+  rotate: false
+  xy: 171, 1933
+  size: 167, 51
+  orig: 167, 51
+  offset: 0, 0
+  index: -1
+Eye5
+  rotate: false
+  xy: 196, 1838
+  size: 173, 87
+  orig: 173, 87
+  offset: 0, 0
+  index: -1
+Eye6
+  rotate: false
+  xy: 371, 1825
+  size: 175, 97
+  orig: 175, 97
+  offset: 0, 0
+  index: -1
+Eye7
+  rotate: false
+  xy: 340, 1927
+  size: 173, 56
+  orig: 173, 56
+  offset: 0, 0
+  index: -1
+Eye8
+  rotate: false
+  xy: 1037, 1919
+  size: 173, 60
+  orig: 173, 60
+  offset: 0, 0
+  index: -1
+Eye9
+  rotate: false
+  xy: 515, 1924
+  size: 173, 59
+  orig: 173, 59
+  offset: 0, 0
+  index: -1
+Eyebrow1
+  rotate: false
+  xy: 2, 1989
+  size: 163, 17
+  orig: 163, 17
+  offset: 0, 0
+  index: -1
+Eyebrow10
+  rotate: false
+  xy: 694, 1984
+  size: 158, 22
+  orig: 158, 22
+  offset: 0, 0
+  index: -1
+Eyebrow2
+  rotate: false
+  xy: 1524, 1977
+  size: 138, 29
+  orig: 138, 29
+  offset: 0, 0
+  index: -1
+Eyebrow3
+  rotate: false
+  xy: 1023, 1982
+  size: 171, 24
+  orig: 171, 24
+  offset: 0, 0
+  index: -1
+Eyebrow4
+  rotate: false
+  xy: 357, 1985
+  size: 170, 21
+  orig: 170, 21
+  offset: 0, 0
+  index: -1
+Eyebrow5
+  rotate: false
+  xy: 529, 1985
+  size: 163, 21
+  orig: 163, 21
+  offset: 0, 0
+  index: -1
+Eyebrow6
+  rotate: false
+  xy: 167, 1986
+  size: 159, 20
+  orig: 159, 20
+  offset: 0, 0
+  index: -1
+Eyebrow7
+  rotate: false
+  xy: 1744, 1974
+  size: 170, 32
+  orig: 170, 32
+  offset: 0, 0
+  index: -1
+Eyebrow8
+  rotate: false
+  xy: 854, 1983
+  size: 167, 23
+  orig: 167, 23
+  offset: 0, 0
+  index: -1
+Eyebrow9
+  rotate: false
+  xy: 1258, 1980
+  size: 166, 26
+  orig: 166, 26
+  offset: 0, 0
+  index: -1
+Mouth1
+  rotate: false
+  xy: 1664, 1977
+  size: 40, 29
+  orig: 40, 29
+  offset: 0, 0
+  index: -1
+Mouth10
+  rotate: false
+  xy: 328, 1986
+  size: 27, 20
+  orig: 27, 20
+  offset: 0, 0
+  index: -1
+Mouth2
+  rotate: false
+  xy: 1196, 1981
+  size: 24, 25
+  orig: 24, 25
+  offset: 0, 0
+  index: -1
+Mouth3
+  rotate: false
+  xy: 1958, 1971
+  size: 47, 35
+  orig: 47, 35
+  offset: 0, 0
+  index: -1
+Mouth4
+  rotate: false
+  xy: 1222, 1981
+  size: 34, 25
+  orig: 34, 25
+  offset: 0, 0
+  index: -1
+Mouth5
+  rotate: false
+  xy: 1493, 1978
+  size: 29, 28
+  orig: 29, 28
+  offset: 0, 0
+  index: -1
+Mouth6
+  rotate: false
+  xy: 1426, 1980
+  size: 28, 26
+  orig: 28, 26
+  offset: 0, 0
+  index: -1
+Mouth7
+  rotate: false
+  xy: 1916, 1974
+  size: 40, 32
+  orig: 40, 32
+  offset: 0, 0
+  index: -1
+Mouth8
+  rotate: false
+  xy: 1456, 1979
+  size: 35, 27
+  orig: 35, 27
+  offset: 0, 0
+  index: -1
+Mouth9
+  rotate: false
+  xy: 1706, 1977
+  size: 36, 29
+  orig: 36, 29
+  offset: 0, 0
+  index: -1
+
+pose_10080_02.png
+pma: true
+size: 2048,2048
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+BG
+  rotate: false
+  xy: 2, 2
+  size: 1361, 1461
+  orig: 1361, 1461
+  offset: 0, 0
+  index: -1
+
+pose_10080_03.png
+pma: true
+size: 2048,2048
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+Body
+  rotate: false
+  xy: 2, 362
+  size: 1958, 1598
+  orig: 1958, 1598
+  offset: 0, 0
+  index: -1

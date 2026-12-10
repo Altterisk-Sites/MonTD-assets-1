@@ -1,0 +1,343 @@
+
+pose_10124_0.png
+pma: true
+size: 2048,2048
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+Body
+  rotate: false
+  xy: 2, 448
+  size: 1740, 1598
+  orig: 1740, 1598
+  offset: 0, 0
+  index: -1
+Cheek1
+  rotate: false
+  xy: 1744, 1736
+  size: 191, 86
+  orig: 191, 86
+  offset: 0, 0
+  index: -1
+Cheek2
+  rotate: false
+  xy: 1744, 1648
+  size: 191, 86
+  orig: 191, 86
+  offset: 0, 0
+  index: -1
+Cheek3
+  rotate: false
+  xy: 1744, 1648
+  size: 191, 86
+  orig: 191, 86
+  offset: 0, 0
+  index: -1
+Cheek4
+  rotate: false
+  xy: 1744, 1648
+  size: 191, 86
+  orig: 191, 86
+  offset: 0, 0
+  index: -1
+Cheek5
+  rotate: false
+  xy: 1744, 1648
+  size: 191, 86
+  orig: 191, 86
+  offset: 0, 0
+  index: -1
+Cheek7
+  rotate: false
+  xy: 1744, 1648
+  size: 191, 86
+  orig: 191, 86
+  offset: 0, 0
+  index: -1
+Cheek6
+  rotate: false
+  xy: 1744, 1560
+  size: 191, 86
+  orig: 191, 86
+  offset: 0, 0
+  index: -1
+Cheek10
+  rotate: false
+  xy: 1744, 1560
+  size: 191, 86
+  orig: 191, 86
+  offset: 0, 0
+  index: -1
+Cheek8
+  rotate: false
+  xy: 1744, 1560
+  size: 191, 86
+  orig: 191, 86
+  offset: 0, 0
+  index: -1
+Cheek9
+  rotate: false
+  xy: 1744, 1560
+  size: 191, 86
+  orig: 191, 86
+  offset: 0, 0
+  index: -1
+Eye1
+  rotate: false
+  xy: 1744, 1323
+  size: 201, 76
+  orig: 201, 76
+  offset: 0, 0
+  index: -1
+Eye10
+  rotate: false
+  xy: 1744, 952
+  size: 200, 71
+  orig: 200, 71
+  offset: 0, 0
+  index: -1
+Eye11
+  rotate: false
+  xy: 1744, 747
+  size: 190, 68
+  orig: 190, 68
+  offset: 0, 0
+  index: -1
+Eye2
+  rotate: false
+  xy: 1744, 1245
+  size: 201, 76
+  orig: 201, 76
+  offset: 0, 0
+  index: -1
+Eye3
+  rotate: false
+  xy: 1744, 1824
+  size: 212, 88
+  orig: 212, 88
+  offset: 0, 0
+  index: -1
+Eye4
+  rotate: false
+  xy: 1744, 674
+  size: 182, 71
+  orig: 182, 71
+  offset: 0, 0
+  index: -1
+Eye5
+  rotate: false
+  xy: 1744, 1167
+  size: 201, 76
+  orig: 201, 76
+  offset: 0, 0
+  index: -1
+Eye6
+  rotate: false
+  xy: 1744, 1480
+  size: 201, 78
+  orig: 201, 78
+  offset: 0, 0
+  index: -1
+Eye7
+  rotate: false
+  xy: 1744, 882
+  size: 203, 68
+  orig: 203, 68
+  offset: 0, 0
+  index: -1
+Eye8
+  rotate: false
+  xy: 1744, 1401
+  size: 201, 77
+  orig: 201, 77
+  offset: 0, 0
+  index: -1
+Eye9
+  rotate: false
+  xy: 1744, 1025
+  size: 200, 71
+  orig: 200, 71
+  offset: 0, 0
+  index: -1
+Eyebrow1
+  rotate: false
+  xy: 2, 361
+  size: 168, 33
+  orig: 168, 33
+  offset: 0, 0
+  index: -1
+Eyebrow10
+  rotate: false
+  xy: 1744, 506
+  size: 192, 55
+  orig: 192, 55
+  offset: 0, 0
+  index: -1
+Eyebrow2
+  rotate: false
+  xy: 2, 396
+  size: 173, 50
+  orig: 173, 50
+  offset: 0, 0
+  index: -1
+Eyebrow3
+  rotate: false
+  xy: 1744, 817
+  size: 213, 63
+  orig: 213, 63
+  offset: 0, 0
+  index: -1
+Eyebrow4
+  rotate: false
+  xy: 1744, 1098
+  size: 214, 67
+  orig: 214, 67
+  offset: 0, 0
+  index: -1
+Eyebrow5
+  rotate: false
+  xy: 1744, 401
+  size: 194, 48
+  orig: 194, 48
+  offset: 0, 0
+  index: -1
+Eyebrow6
+  rotate: false
+  xy: 1744, 616
+  size: 217, 56
+  orig: 217, 56
+  offset: 0, 0
+  index: -1
+Eyebrow7
+  rotate: false
+  xy: 177, 411
+  size: 196, 35
+  orig: 196, 35
+  offset: 0, 0
+  index: -1
+Eyebrow8
+  rotate: false
+  xy: 1744, 563
+  size: 216, 51
+  orig: 216, 51
+  offset: 0, 0
+  index: -1
+Eyebrow9
+  rotate: false
+  xy: 1744, 451
+  size: 193, 53
+  orig: 193, 53
+  offset: 0, 0
+  index: -1
+Mouth1
+  rotate: false
+  xy: 1958, 1812
+  size: 81, 51
+  orig: 81, 51
+  offset: 0, 0
+  index: -1
+Mouth10
+  rotate: false
+  xy: 2007, 1796
+  size: 33, 14
+  orig: 33, 14
+  offset: 0, 0
+  index: -1
+Mouth2
+  rotate: false
+  xy: 1937, 1719
+  size: 64, 39
+  orig: 64, 39
+  offset: 0, 0
+  index: -1
+Mouth3
+  rotate: false
+  xy: 1937, 1667
+  size: 53, 17
+  orig: 53, 17
+  offset: 0, 0
+  index: -1
+Mouth4
+  rotate: false
+  xy: 1937, 1760
+  size: 68, 50
+  orig: 68, 50
+  offset: 0, 0
+  index: -1
+Mouth5
+  rotate: false
+  xy: 1994, 1703
+  size: 44, 14
+  orig: 44, 14
+  offset: 0, 0
+  index: -1
+Mouth6
+  rotate: false
+  xy: 1937, 1686
+  size: 55, 31
+  orig: 55, 31
+  offset: 0, 0
+  index: -1
+Mouth7
+  rotate: false
+  xy: 2003, 1730
+  size: 42, 28
+  orig: 42, 28
+  offset: 0, 0
+  index: -1
+Mouth8
+  rotate: false
+  xy: 2007, 1779
+  size: 25, 15
+  orig: 25, 15
+  offset: 0, 0
+  index: -1
+Mouth9
+  rotate: false
+  xy: 1958, 1865
+  size: 88, 47
+  orig: 88, 47
+  offset: 0, 0
+  index: -1
+Nose
+  rotate: false
+  xy: 2037, 2040
+  size: 5, 6
+  orig: 5, 6
+  offset: 0, 0
+  index: -1
+Sweat10
+  rotate: false
+  xy: 177, 366
+  size: 136, 43
+  orig: 136, 43
+  offset: 0, 0
+  index: -1
+Sweat7
+  rotate: false
+  xy: 375, 403
+  size: 137, 43
+  orig: 137, 43
+  offset: 0, 0
+  index: -1
+Sweat9
+  rotate: false
+  xy: 1744, 1914
+  size: 291, 132
+  orig: 291, 132
+  offset: 0, 0
+  index: -1
+
+pose_10124_02.png
+pma: true
+size: 2048,2048
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+BG
+  rotate: false
+  xy: 2, 157
+  size: 1722, 1567
+  orig: 1722, 1567
+  offset: 0, 0
+  index: -1

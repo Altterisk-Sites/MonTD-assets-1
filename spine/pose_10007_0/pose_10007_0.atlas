@@ -1,0 +1,154 @@
+
+pose_10007_0.png
+pma: true
+size: 2048,2048
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+Body
+  rotate: false
+  xy: 2, 2
+  size: 1947, 1906
+  orig: 1947, 1906
+  offset: 0, 0
+  index: -1
+Center
+  rotate: false
+  xy: 2, 2026
+  size: 6, 6
+  orig: 6, 6
+  offset: 0, 0
+  index: -1
+Cheek1
+  rotate: false
+  xy: 1506, 1930
+  size: 194, 102
+  orig: 194, 102
+  offset: 0, 0
+  index: -1
+Cheek2
+  rotate: false
+  xy: 1702, 1910
+  size: 232, 122
+  orig: 232, 122
+  offset: 0, 0
+  index: -1
+Eye1
+  rotate: false
+  xy: 1317, 1936
+  size: 187, 96
+  orig: 187, 96
+  offset: 0, 0
+  index: -1
+Eye2
+  rotate: false
+  xy: 1129, 1944
+  size: 186, 88
+  orig: 186, 88
+  offset: 0, 0
+  index: -1
+Eye3
+  rotate: false
+  xy: 951, 1964
+  size: 176, 68
+  orig: 176, 68
+  offset: 0, 0
+  index: -1
+Eye4
+  rotate: false
+  xy: 774, 1972
+  size: 175, 60
+  orig: 175, 60
+  offset: 0, 0
+  index: -1
+Eyebrow1
+  rotate: false
+  xy: 252, 1997
+  size: 100, 35
+  orig: 100, 35
+  offset: 0, 0
+  index: -1
+Eyebrow2
+  rotate: false
+  xy: 564, 1989
+  size: 96, 43
+  orig: 96, 43
+  offset: 0, 0
+  index: -1
+Eyebrow3
+  rotate: false
+  xy: 462, 1991
+  size: 100, 41
+  orig: 100, 41
+  offset: 0, 0
+  index: -1
+Eyebrow4
+  rotate: false
+  xy: 354, 1994
+  size: 106, 38
+  orig: 106, 38
+  offset: 0, 0
+  index: -1
+Mouth1_1
+  rotate: false
+  xy: 22, 2013
+  size: 42, 19
+  orig: 42, 19
+  offset: 0, 0
+  index: -1
+Mouth1_2
+  rotate: false
+  xy: 662, 1989
+  size: 51, 43
+  orig: 51, 43
+  offset: 0, 0
+  index: -1
+Mouth2_1
+  rotate: false
+  xy: 101, 2011
+  size: 20, 21
+  orig: 20, 21
+  offset: 0, 0
+  index: -1
+Mouth2_2
+  rotate: false
+  xy: 227, 2003
+  size: 23, 29
+  orig: 23, 29
+  offset: 0, 0
+  index: -1
+Mouth3_1
+  rotate: false
+  xy: 66, 2013
+  size: 33, 19
+  orig: 33, 19
+  offset: 0, 0
+  index: -1
+Mouth3_2
+  rotate: false
+  xy: 123, 2006
+  size: 47, 26
+  orig: 47, 26
+  offset: 0, 0
+  index: -1
+Mouth4_1
+  rotate: false
+  xy: 172, 2005
+  size: 53, 27
+  orig: 53, 27
+  offset: 0, 0
+  index: -1
+Mouth4_2
+  rotate: false
+  xy: 715, 1986
+  size: 57, 46
+  orig: 57, 46
+  offset: 0, 0
+  index: -1
+Nose
+  rotate: false
+  xy: 10, 2017
+  size: 10, 15
+  orig: 10, 15
+  offset: 0, 0
+  index: -1
