@@ -1,5 +1,5 @@
 
-pose_10119_0.png
+pose_70119_0.png
 pma: true
 size: 2048,2048
 format: RGBA8888
@@ -24,6 +24,13 @@ BL_Head_Flower_Grass2
   xy: 301, 954
   size: 39, 64
   orig: 39, 64
+  offset: 0, 0
+  index: -1
+BL_Plant1
+  rotate: 270
+  xy: 1594, 1180
+  size: 150, 156
+  orig: 150, 156
   offset: 0, 0
   index: -1
 BL_Rubble1
@@ -140,49 +147,49 @@ Body_Root
   index: -1
 Cheek1
   rotate: false
-  xy: 1042, 526
+  xy: 135, 636
   size: 98, 59
   orig: 98, 59
   offset: 0, 0
   index: -1
 Cheek10
   rotate: false
-  xy: 1042, 526
+  xy: 135, 636
   size: 98, 59
   orig: 98, 59
   offset: 0, 0
   index: -1
 Cheek11
   rotate: false
-  xy: 1042, 526
+  xy: 135, 636
   size: 98, 59
   orig: 98, 59
   offset: 0, 0
   index: -1
 Cheek6_1
   rotate: false
-  xy: 1042, 526
+  xy: 135, 636
   size: 98, 59
   orig: 98, 59
   offset: 0, 0
   index: -1
 Cheek7_1
   rotate: false
-  xy: 1042, 526
+  xy: 135, 636
   size: 98, 59
   orig: 98, 59
   offset: 0, 0
   index: -1
 Cheek8_1
   rotate: false
-  xy: 1042, 526
+  xy: 135, 636
   size: 98, 59
   orig: 98, 59
   offset: 0, 0
   index: -1
 Cheek9
   rotate: false
-  xy: 1042, 526
+  xy: 135, 636
   size: 98, 59
   orig: 98, 59
   offset: 0, 0
@@ -252,7 +259,7 @@ Eye4
   index: -1
 Eye5
   rotate: false
-  xy: 573, 730
+  xy: 4, 638
   size: 69, 40
   orig: 70, 40
   offset: 0, 0
@@ -266,21 +273,21 @@ Eye6
   index: -1
 Eye7
   rotate: false
-  xy: 4, 817
+  xy: 231, 606
   size: 68, 35
   orig: 69, 35
   offset: 0, 0
   index: -1
 Eye8
   rotate: false
-  xy: 1397, 1791
+  xy: 573, 730
   size: 69, 40
   orig: 70, 40
   offset: 0, 0
   index: -1
 Eye9
   rotate: false
-  xy: 4, 649
+  xy: 1543, 1501
   size: 69, 34
   orig: 69, 34
   offset: 0, 0
@@ -336,7 +343,7 @@ Eyebrow6
   index: -1
 Eyebrow7
   rotate: false
-  xy: 4, 629
+  xy: 1350, 1804
   size: 53, 16
   orig: 54, 17
   offset: 1, 1
@@ -399,7 +406,7 @@ FL_Plant4
   index: -1
 FL_Plant_Ivy2
   rotate: false
-  xy: 1300, 793
+  xy: 1619, 1449
   size: 51, 70
   orig: 51, 70
   offset: 0, 0
@@ -523,6 +530,13 @@ FR_Rubble7
   orig: 31, 27
   offset: 0, 0
   index: -1
+F_Body_Ivy1
+  rotate: true
+  xy: 1737, 1291
+  size: 134, 97
+  orig: 134, 97
+  offset: 0, 0
+  index: -1
 F_Grass
   rotate: false
   xy: 1490, 1996
@@ -574,7 +588,7 @@ Head_Flower4
   index: -1
 Head_Flower5
   rotate: false
-  xy: 1622, 1438
+  xy: 1412, 1764
   size: 50, 70
   orig: 50, 71
   offset: 0, 1
@@ -630,7 +644,7 @@ L_Dust
   index: -1
 L_Flower_Middle1
   rotate: false
-  xy: 1587, 1221
+  xy: 4, 680
   size: 133, 169
   orig: 133, 169
   offset: 0, 0
@@ -714,7 +728,7 @@ L_Skirt_Petal1
   index: -1
 L_Smoke4
   rotate: false
-  xy: 160, 603
+  xy: 212, 117
   size: 105, 112
   orig: 105, 112
   offset: 0, 0
@@ -728,7 +742,7 @@ L_Smoke5
   index: -1
 L_Smoke6
   rotate: false
-  xy: 1570, 1188
+  xy: 1569, 1316
   size: 64, 90
   orig: 64, 90
   offset: 0, 0
@@ -859,13 +873,6 @@ Nose
   orig: 9, 9
   offset: 0, 0
   index: -1
-R_Arm2
-  rotate: false
-  xy: 1709, 1290
-  size: 111, 143
-  orig: 111, 143
-  offset: 0, 0
-  index: -1
 R_Arm3
   rotate: false
   xy: 658, 1947
@@ -924,7 +931,7 @@ R_Head_Flower_Grass2
   index: -1
 R_Head_Flower_Ivy
   rotate: false
-  xy: 564, 130
+  xy: 1060, 525
   size: 95, 58
   orig: 95, 58
   offset: 0, 0
@@ -944,8 +951,8 @@ R_Root2
   offset: 0, 0
   index: -1
 R_Skirt_Grass2
-  rotate: 180
-  xy: 4, 668
+  rotate: true
+  xy: 1542, 500
   size: 160, 130
   orig: 160, 130
   offset: 0, 0
@@ -1020,13 +1027,6 @@ Sweat8
   orig: 106, 89
   offset: 0, 0
   index: -1
-Underwear
-  rotate: true
-  xy: 1559, 474
-  size: 218, 125
-  orig: 218, 125
-  offset: 0, 0
-  index: -1
 Waist_Flower
   rotate: true
   xy: 1517, 1515
@@ -1057,13 +1057,13 @@ Weapon3
   index: -1
 Weapon_String1_H
   rotate: true
-  xy: 1204, 28
+  xy: 1535, 649
   size: 104, 151
   orig: 104, 152
   offset: 0, 1
   index: -1
 
-pose_10119_02.png
+pose_70119_02.png
 pma: true
 size: 2048,2048
 format: RGBA8888
@@ -1095,13 +1095,6 @@ BL_Hair1
   xy: 1383, 1455
   size: 302, 589
   orig: 302, 589
-  offset: 0, 0
-  index: -1
-BL_Plant1
-  rotate: false
-  xy: 1702, 1888
-  size: 150, 156
-  orig: 150, 156
   offset: 0, 0
   index: -1
 BL_Plant2
@@ -1183,7 +1176,7 @@ FL_Plant2
   index: -1
 FL_Plant3
   rotate: false
-  xy: 1399, 1704
+  xy: 49, 241
   size: 199, 279
   orig: 199, 279
   offset: 0, 0
@@ -1237,13 +1230,6 @@ FR_Plant_Ivy1
   orig: 786, 519
   offset: 0, 0
   index: -1
-F_Body_Ivy1
-  rotate: false
-  xy: 1094, 1947
-  size: 134, 97
-  orig: 134, 97
-  offset: 0, 0
-  index: -1
 F_Body_Ivy2
   rotate: false
   xy: 610, 863
@@ -1253,7 +1239,7 @@ F_Body_Ivy2
   index: -1
 F_Hair2
   rotate: false
-  xy: 188, 1691
+  xy: 1127, 1917
   size: 180, 128
   orig: 180, 128
   offset: 0, 0
@@ -1356,6 +1342,13 @@ Mask
   orig: 133, 120
   offset: 0, 0
   index: -1
+R_Arm2
+  rotate: false
+  xy: 1253, 1902
+  size: 111, 143
+  orig: 111, 143
+  offset: 0, 0
+  index: -1
 R_Hand
   rotate: false
   xy: 194, 1919
@@ -1379,7 +1372,7 @@ R_Line_Effect3
   index: -1
 R_Liquid1
   rotate: false
-  xy: 1251, 1883
+  xy: 1427, 1883
   size: 85, 162
   orig: 85, 162
   offset: 0, 0
@@ -1483,7 +1476,7 @@ Weapon_String1_G
   offset: 0, 0
   index: -1
 
-pose_10119_03.png
+pose_70119_03.png
 pma: true
 size: 2048,2048
 format: RGBA8888
